@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Privacy policy – Monita</title>
-<meta name="description" content="How Monita handles your personal data.">
+<meta name="description" content="How the Monita app handles your personal data.">
 <link rel="alternate" hreflang="sv" href="https://monita.nu/integritet/">
 <link rel="alternate" hreflang="en" href="https://monita.nu/en/privacy/">
 <style>
@@ -36,59 +36,60 @@ nav a.lang{border:1px solid var(--line);border-radius:6px;padding:2px 8px}
 <main>
 <h1>Privacy policy</h1>
 <p class="small">Last updated 23 December 2026. This is a translation; if the versions differ, the <a href="/integritet/">Swedish version</a> applies.</p>
-<p>This policy describes what personal data Monita stores, why, for how long, and what rights you have. In short: we only store what the service needs to work, we show no ads, we do not track you across apps or websites, and we never sell data.</p>
+<p>This policy covers the Monita app, the page where you create your account and the website monita.nu. It describes what personal data we store, why, for how long, and what rights you have. In short: we only store what is needed for the app to work and improve, we show no ads, we do not track you across apps or websites, and we never sell data.</p>
 
 <h2>Who is responsible</h2>
-<p>The data controller is Fredrik Bjurulf, who runs Monita as a private individual. No company is behind the service. Send questions about your data to <a href="mailto:privacy@monita.nu">privacy@monita.nu</a>.</p>
+<p>The data controller is Fredrik Bjurulf, who runs Monita as a private individual. No company is behind the app. Send questions about your data to <a href="mailto:privacy@monita.nu">privacy@monita.nu</a>.</p>
 
 <h2>What we store and why</h2>
 <div class="tablewrap"><table>
 <tr><th>Data</th><th>Why</th><th>Legal basis</th><th>How long</th></tr>
-<tr><td>Name, email address and password (stored as a hash, never in plain text), language and plan</td><td>So you can create an account, sign in and reset your password</td><td>Contract</td><td>As long as you have the account</td></tr>
-<tr><td>The companies you follow and your settings</td><td>To put together your morning briefing</td><td>Contract</td><td>As long as you have the account</td></tr>
-<tr><td>Delivery channels: email address for the briefing and Telegram ID, if you chose them</td><td>To send the briefing where you want it</td><td>Contract</td><td>As long as you have the account</td></tr>
-<tr><td>Push notification token, if you turned on notifications</td><td>To send notifications to your phone</td><td>Contract</td><td>As long as you have the account and the device</td></tr>
-<tr><td>Suggested keywords and company descriptions you submit</td><td>These texts are shared by all users. We store who suggested what so abuse can be undone</td><td>Contract</td><td>As long as the service exists. The link to you is removed when you delete your account</td></tr>
+<tr><td>Your account: name, email address, password (stored as a hash, never in plain text), language, time zone and plan</td><td>So you can create an account, sign in and reset your password</td><td>Contract</td><td>As long as you have the account</td></tr>
+<tr><td>The companies you follow and your settings</td><td>To show the right news in your feed</td><td>Contract</td><td>As long as you have the account</td></tr>
 <tr><td>Feedback: thumbs up or down and comments</td><td>To improve the selection and correct errors</td><td>Legitimate interest</td><td>24 months. The link to you is removed when you delete your account</td></tr>
-<tr><td>When you sign in and open the app (time, platform and app version, no IP address)</td><td>To understand how the service is used and make sure it works</td><td>Legitimate interest</td><td>13 months</td></tr>
-<tr><td>Which articles you have already received (only a code computed from the link)</td><td>So you do not get the same story twice</td><td>Contract</td><td>30 days</td></tr>
+<tr><td>Suggested keywords and company descriptions you submit</td><td>These texts are shared by all users. We store who suggested what so abuse can be undone</td><td>Contract</td><td>As long as the service exists. The link to you is removed when you delete your account</td></tr>
+<tr><td>When you sign in and open the app (time, platform and app version, no IP address)</td><td>To understand how the app is used and make sure it works</td><td>Legitimate interest</td><td>13 months. The link to you is removed when you delete your account</td></tr>
+<tr><td>Weekly report to the person who runs Monita: names of new and active users, how often they use the app and how many companies they follow</td><td>To follow usage and costs</td><td>Legitimate interest</td><td>12 months</td></tr>
 <tr><td>Sign-in tokens and codes for registration and forgotten passwords (stored as hashes)</td><td>To keep you signed in and verify your email address</td><td>Contract</td><td>Up to 30 days after they expire</td></tr>
-<tr><td>IP addresses in technical logs</td><td>For security: limits on repeated sign-in attempts, alerts on suspicious activity, and troubleshooting</td><td>Legitimate interest</td><td>At most 30 days. Never stored in the database</td></tr>
+<tr><td>IP addresses in technical logs and security alerts</td><td>For security: limits on repeated sign-in attempts, alerts on suspicious activity, and troubleshooting</td><td>Legitimate interest</td><td>At most 30 days. Never stored in the database</td></tr>
 </table></div>
-<p>We use no cookies for tracking or advertising and no third-party analytics, neither in the app nor on this website.</p>
+<p><strong>On your phone</strong>, the app stores your sign-in and a copy of your feed so you can read it offline. The copy is removed when you sign out.</p>
+<p>We use no cookies for tracking or advertising and no third-party analytics, neither in the app nor on the website.</p>
 
 <h2>AI and your data</h2>
 <p>Monita uses the AI service Claude from Anthropic for several narrowly defined tasks: assessing, checking and summarising news articles, and producing company descriptions and search keywords. What is sent to the AI service is news text and company names, never your name, your email address or which companies you follow. Your data is not used to train AI models.</p>
 
 <h2>Who else processes data</h2>
-<p>Monita runs on its own server in Sweden. A few outside services are needed for it to work:</p>
+<p>Your data is kept on our own server in Sweden. A few outside services are needed for the app to work:</p>
 <div class="tablewrap"><table>
 <tr><th>Recipient</th><th>What they receive</th><th>Country</th></tr>
+<tr><td>Tailscale</td><td>Relays the traffic between the app and the server and therefore sees your IP address. The content is encrypted and cannot be read by Tailscale</td><td>USA and Canada</td></tr>
+<tr><td>Expo</td><td>Your IP address and technical information, such as app version, when the app checks for updates</td><td>USA</td></tr>
+<tr><td>Apple</td><td>You install the app through Apple, which processes your data under its own terms. We may receive crash reports and feedback you send through TestFlight</td><td>USA</td></tr>
 <tr><td>Anthropic (the AI service Claude)</td><td>News text and company names. No personal data about you</td><td>USA</td></tr>
-<tr><td>Email service: Google (Gmail)</td><td>Your email address and the content of the emails we send, such as verification codes and briefings</td><td>USA</td></tr>
-<tr><td>Telegram, if you chose it as a channel</td><td>Your Telegram ID and the briefing</td><td>Outside the EU</td></tr>
-<tr><td>Telegram, for messages to the person who runs Monita</td><td>Feedback and suggestions you submit, with your name or user number, and the IP address in security alerts. This applies even if you do not use Telegram yourself</td><td>Outside the EU</td></tr>
-<tr><td>Tailscale</td><td>Relays the traffic between you and the server and therefore sees your IP address. The content is encrypted and cannot be read by Tailscale</td><td>USA and Canada</td></tr>
-<tr><td>Apple and Expo, if you turned on notifications</td><td>Push token and the text of the notification</td><td>USA</td></tr>
+<tr><td>Google (Gmail)</td><td>Your email address and the emails we send you, such as codes for creating an account or changing your password, and emails you send to us</td><td>USA</td></tr>
+<tr><td>Loopia</td><td>Forwards emails you send to our addresses at monita.nu</td><td>Sweden</td></tr>
 <tr><td>Dropbox</td><td>Encrypted backups of the database. Dropbox cannot read the content</td><td>USA</td></tr>
-<tr><td>GitHub, which hosts the website monita.nu</td><td>Your IP address when you visit the website. GitHub logs it for security purposes</td><td>USA</td></tr>
+<tr><td>Telegram</td><td>Used for messages to the person who runs Monita: feedback and suggestions with your name or user number, the weekly report, and the IP address in security alerts</td><td>Outside the EU</td></tr>
+<tr><td>GitHub</td><td>Hosts the website monita.nu and logs visitors' IP addresses for security purposes</td><td>USA</td></tr>
 </table></div>
-<p>Transfers to the USA rely on the European Commission's standard contractual clauses or the EU–US Data Privacy Framework, under each provider's terms. If you choose Telegram as a channel, Telegram's own terms apply.</p>
+<p>Transfers to the USA rely on the European Commission's standard contractual clauses or the EU–US Data Privacy Framework, under each provider's terms.</p>
+<p class="small">A few accounts also receive the summary by email or Telegram. This cannot be turned on in the app. For those accounts, the email address or Telegram ID is stored as long as the account exists, and a code for each article sent is stored for 30 days so the same story is not sent twice. The summary is then sent through Google or Telegram.</p>
 
 <h2>When you delete your account</h2>
-<p>You can delete your account directly in the app under <strong>Inställningar</strong> (Settings). Your name, email address, password, watchlist, delivery channels and push token are then deleted. Feedback and suggestions remain without any link to you. Backups are overwritten continuously, so after at most five weeks no data about you remains in any copy. Read more under <a href="/en/delete-account/">Delete account</a>.</p>
+<p>You can delete your account directly in the app under <strong>Inställningar</strong> (Settings). Your name, email address, password, watchlist and sign-ins are then deleted. Feedback and suggestions remain in the database without any link to you. Backups are overwritten continuously, so after at most five weeks no data about you remains in any copy. Your name may remain in older weekly reports for at most 12 months and in older Telegram messages. Email us if you want it removed sooner. Read more under <a href="/en/delete-account/">Delete account</a>.</p>
 
 <h2>Your rights</h2>
 <ul>
-<li><strong>Access and get a copy of your data.</strong> In the app under <strong>Inställningar</strong> (Settings) you will find <strong>Ladda ner mina uppgifter</strong> (Download my data), which gives you everything we hold about you in a machine-readable file (JSON).</li>
-<li><strong>Rectify</strong> incorrect data. You can change most of it yourself in the app.</li>
+<li><strong>Access and get a copy of your data.</strong> In the app under <strong>Inställningar</strong> (Settings) you will find <strong>Ladda ner mina uppgifter</strong> (Download my data), which gives you what is stored about your account in a machine-readable file (JSON).</li>
+<li><strong>Rectify</strong> incorrect data. You change companies and password yourself in the app. Email us if your name or email address is wrong.</li>
 <li><strong>Erase</strong> your data by deleting your account.</li>
 <li><strong>Object</strong> to processing based on legitimate interest, and <strong>restrict</strong> processing.</li>
 </ul>
 <p>Contact <a href="mailto:privacy@monita.nu">privacy@monita.nu</a> to exercise any of these rights. We reply within one month. If you are unhappy with how we handle your data, you can complain to the Swedish Authority for Privacy Protection (IMY), <a href="https://www.imy.se/en/">imy.se</a>.</p>
 
 <h2>Security</h2>
-<p>Traffic to the server is encrypted (https), passwords are stored as hashes, backups are encrypted and sign-in is protected against repeated attempts. The service can only be administered from a private network.</p>
+<p>Traffic between the app and the server is encrypted (https), passwords are stored as hashes, backups are encrypted and sign-in is protected against repeated attempts. The service can only be administered from a private network.</p>
 
 <h2>AI-generated content</h2>
 <p>The summaries in Monita are created by AI. Every statement must have a source you can open and read yourself, but the texts may still contain errors or miss important news. The content is not investment advice.</p>
