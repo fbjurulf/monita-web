@@ -52,6 +52,7 @@ nav a.lang{border:1px solid var(--line);border-radius:6px;padding:2px 8px}
 <tr><td>Weekly report to the person who runs Monita: user numbers, how often the app is used and how many companies are followed. No names or email addresses</td><td>To follow usage and costs</td><td>Legitimate interest</td><td>12 months</td></tr>
 <tr><td>Sign-in tokens and codes for registration and forgotten passwords (stored as hashes)</td><td>To keep you signed in and verify your email address</td><td>Contract</td><td>Up to 30 days after they expire</td></tr>
 <tr><td>IP addresses in technical logs and security alerts</td><td>For security: limits on repeated sign-in attempts, alerts on suspicious activity, and troubleshooting</td><td>Legitimate interest</td><td>At most 30 days. Never stored in the database</td></tr>
+<tr><td>What you type in the company search (ends up in the server's technical logs together with the IP address)</td><td>To show search results and for troubleshooting</td><td>Contract and legitimate interest</td><td>At most 30 days. Never stored in the database</td></tr>
 </table></div>
 <p><strong>On your phone</strong>, the app stores your sign-in and a copy of your feed so you can read it offline. The copy is removed when you sign out.</p>
 <p>We use no cookies for tracking or advertising and no third-party analytics, neither in the app nor on the website.</p>
@@ -64,7 +65,7 @@ nav a.lang{border:1px solid var(--line);border-radius:6px;padding:2px 8px}
 <div class="tablewrap"><table>
 <tr><th>Recipient</th><th>What they receive</th><th>Country</th></tr>
 <tr><td>Tailscale</td><td>Relays the traffic between the app and the server and therefore sees your IP address. The content is encrypted and cannot be read by Tailscale</td><td>USA and Canada</td></tr>
-<tr><td>Expo</td><td>Your IP address and technical information, such as app version, when the app checks for updates</td><td>USA</td></tr>
+<tr><td>Expo</td><td>Your IP address, a random ID for the installation, technical information such as app version, and error texts if an update could not start. Sent when the app checks for updates. The ID is not linked to your account</td><td>USA</td></tr>
 <tr><td>Apple</td><td>You install the app through Apple, which processes your data under its own terms. We may receive crash reports and feedback you send through TestFlight</td><td>USA</td></tr>
 <tr><td>Anthropic (the AI service Claude)</td><td>News text and company names. No personal data about you</td><td>USA</td></tr>
 <tr><td>Amazon Web Services (Amazon SES)</td><td>Your email address and the emails we send you, such as codes for creating an account or changing your password</td><td>Sweden (Stockholm). The company is American</td></tr>

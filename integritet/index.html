@@ -52,6 +52,7 @@ nav a.lang{border:1px solid var(--line);border-radius:6px;padding:2px 8px}
 <tr><td>Veckorapport till den som driver Monita: användarnummer, hur ofta appen används och hur många bolag som följs. Inga namn eller e-postadresser</td><td>För att följa användning och kostnader</td><td>Berättigat intresse</td><td>12 månader</td></tr>
 <tr><td>Inloggningsnycklar och koder för registrering och glömt lösenord (sparade som hash)</td><td>För att hålla dig inloggad och kunna verifiera din e-postadress</td><td>Avtal</td><td>Upp till 30 dagar efter att de har gått ut</td></tr>
 <tr><td>IP-adresser i tekniska loggar och säkerhetslarm</td><td>För säkerhet: spärrar mot upprepade inloggningsförsök, larm vid misstänkt aktivitet och felsökning</td><td>Berättigat intresse</td><td>Högst 30 dagar. Sparas aldrig i databasen</td></tr>
+<tr><td>Det du skriver i bolagssökningen (hamnar i serverns tekniska loggar tillsammans med IP-adressen)</td><td>För att visa sökträffar och för felsökning</td><td>Avtal och berättigat intresse</td><td>Högst 30 dagar. Sparas aldrig i databasen</td></tr>
 </table></div>
 <p><strong>I din telefon</strong> sparar appen din inloggning och en kopia av ditt flöde, så att du kan läsa det utan uppkoppling. Kopian tas bort när du loggar ut.</p>
 <p>Vi använder inga kakor för spårning eller reklam och inga analysverktyg från tredje part, varken i appen eller på webbplatsen.</p>
@@ -64,7 +65,7 @@ nav a.lang{border:1px solid var(--line);border-radius:6px;padding:2px 8px}
 <div class="tablewrap"><table>
 <tr><th>Mottagare</th><th>Vad de får</th><th>Land</th></tr>
 <tr><td>Tailscale</td><td>Förmedlar trafiken mellan appen och servern och ser därför din IP-adress. Innehållet är krypterat och kan inte läsas av Tailscale</td><td>USA och Kanada</td></tr>
-<tr><td>Expo</td><td>Din IP-adress och teknisk information, till exempel appversion, när appen söker efter uppdateringar</td><td>USA</td></tr>
+<tr><td>Expo</td><td>Din IP-adress, ett slumpat id för installationen, teknisk information som appversion och feltexter om en uppdatering inte kunde starta. Skickas när appen söker efter uppdateringar. Id:t är inte kopplat till ditt konto</td><td>USA</td></tr>
 <tr><td>Apple</td><td>Du installerar appen via Apple, som behandlar dina uppgifter enligt sina egna villkor. Vi kan få kraschrapporter och återkoppling som du skickar via TestFlight</td><td>USA</td></tr>
 <tr><td>Anthropic (AI-tjänsten Claude)</td><td>Nyhetstexter och bolagsnamn. Inga personuppgifter om dig</td><td>USA</td></tr>
 <tr><td>Amazon Web Services (Amazon SES)</td><td>Din e-postadress och de mejl vi skickar till dig, till exempel koder för att skapa konto eller byta lösenord</td><td>Sverige (Stockholm). Bolaget är amerikanskt</td></tr>
